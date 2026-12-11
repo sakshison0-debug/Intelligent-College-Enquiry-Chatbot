@@ -1,0 +1,24 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Ignore all pickle files except trained chatbot model
+*.pkl
+!model/chatbot_model.pkl
+
+# Backup files
+app_backup.py
+app_admin_backup.py
+app_final_backup.py
+
+# Temporary files
+*.log
+.DS_Store

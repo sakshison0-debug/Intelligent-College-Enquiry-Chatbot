@@ -1,0 +1,150 @@
+{
+    "colleges": [
+        {
+            "name": "Indore Institute of Science and Technology",
+            "short_name": "IIST",
+            "location": "Indore, Madhya Pradesh",
+            "faqs": [
+                {
+                    "category": "courses",
+                    "question": "Which courses are available?",
+                    "keywords": [
+                        "courses",
+                        "programs",
+                        "branches",
+                        "degrees"
+                    ],
+                    "answer": "Indore Institute of Science and Technology offers engineering and technology-related programs. Please check the official college website for the current list of courses."
+                },
+                {
+                    "category": "admission",
+                    "question": "How can I apply for admission?",
+                    "keywords": [
+                        "admission",
+                        "apply",
+                        "application",
+                        "enrollment"
+                    ],
+                    "answer": "For admission details, eligibility and application procedures, please refer to the official IIST admission information or contact the college admission office."
+                },
+                {
+                    "category": "fees",
+                    "question": "What is the fee structure?",
+                    "keywords": [
+                        "fees",
+                        "fee",
+                        "cost",
+                        "payment"
+                    ],
+                    "answer": "The fee structure may vary by course and academic year. Please contact the college office or check the official website for updated fees."
+                },
+                {
+                    "category": "placement",
+                    "question": "Does the college provide placement?",
+                    "keywords": [
+                        "placement",
+                        "jobs",
+                        "companies",
+                        "recruitment"
+                    ],
+                    "answer": "For the latest placement statistics, recruiting companies and placement opportunities, please contact the IIST placement cell."
+                },
+                {
+                    "category": "location",
+                    "question": "Where is the college located?",
+                    "keywords": [
+                        "location",
+                        "address",
+                        "where",
+                        "place"
+                    ],
+                    "answer": "Indore Institute of Science and Technology is located in Indore, Madhya Pradesh. Please verify the current campus address on its official website."
+                },
+                {
+                    "category": "other",
+                    "question": "What is the library timing?",
+                    "keywords": [
+                        "library",
+                        "timing",
+                        "books"
+                    ],
+                    "answer": "The college library is available for students from 9 AM to 6 PM. Please confirm the current timing with the college."
+                },
+                {
+                    "category": "other",
+                    "question": "Does the college provide sports facilities?",
+                    "keywords": [
+                        "sports",
+                        "games",
+                        "facilities",
+                        "playground",
+                        "activities"
+                    ],
+                    "answer": "Please contact the college office for information about sports facilities."
+                }
+            ]
+        },
+        {
+            "name": "Shri Govindram Seksaria Institute of Technology and Science",
+            "short_name": "SGSITS",
+            "location": "Indore, Madhya Pradesh",
+            "faqs": [
+                {
+                    "category": "courses",
+                    "question": "What courses does SGSITS offer?",
+                    "keywords": [
+                        "courses",
+                        "programs",
+                        "branches",
+                        "degrees"
+                    ],
+                    "answer": "SGSITS offers engineering, technology and other academic programs. Check the official SGSITS website for the current course list."
+                },
+                {
+                    "category": "admission",
+                    "question": "How can I get admission in SGSITS?",
+                    "keywords": [
+                        "admission",
+                        "apply",
+                        "eligibility",
+                        "entrance"
+                    ],
+                    "answer": "For current admission procedures and eligibility criteria, refer to the official SGSITS admission information."
+                },
+                {
+                    "category": "fees",
+                    "question": "What are the fees at SGSITS?",
+                    "keywords": [
+                        "fees",
+                        "fee",
+                        "cost",
+                        "payment"
+                    ],
+                    "answer": "SGSITS fees depend on the course and academic year. Please check the official fee notification."
+                },
+                {
+                    "category": "placement",
+                    "question": "What are the placement opportunities?",
+                    "keywords": [
+                        "placement",
+                        "jobs",
+                        "companies",
+                        "recruitment"
+                    ],
+                    "answer": "For verified placement statistics and company details, contact the SGSITS placement cell or check its official placement information."
+                },
+                {
+                    "category": "location",
+                    "question": "Where is SGSITS located?",
+                    "keywords": [
+                        "location",
+                        "address",
+                        "where",
+                        "place"
+                    ],
+                    "answer": "SGSITS is located in Indore, Madhya Pradesh."
+                }
+            ]
+        }
+    ]
+}
