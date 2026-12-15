@@ -1,8 +1,6 @@
 
 import streamlit as st
 import json
-import subprocess
-import sys
 import pandas as pd
 import hmac
 from pathlib import Path
@@ -47,28 +45,10 @@ def load_chatbot():
     return CollegeChatbot()
 
 
-def retrain_chatbot():
-    return subprocess.run(
-        [
-            sys.executable,
-            str(BASE_DIR / "train_model.py")
-        ],
-        cwd=BASE_DIR,
-        capture_output=True,
-        text=True
-    )
-
-
 def update_model():
-    result = retrain_chatbot()
-
-    if result.returncode == 0:
-        load_chatbot.clear()
-        st.success("Chatbot model updated successfully!")
-        st.rerun()
-    else:
-        st.error("Data saved, but model training failed.")
-        st.code(result.stderr)
+    load_chatbot.clear()
+    st.success("College knowledge base updated successfully!")
+    st.rerun()
 
 
 # --------------------------------
@@ -298,7 +278,7 @@ for message in st.session_state.messages:
         if "similarity" in message:
 
             st.caption(
-                f"Matching similarity: {message['similarity']}%"
+                f"Relevance score: {message['similarity']}%"
             )
 
 
@@ -374,26 +354,41 @@ if user_question:
     with st.chat_message("user"):
         st.write(user_question)
 
-    result = chatbot.get_response(
-        user_question,
-        selected_college
-    )
-
-    answer = result["answer"]
-
-    st.session_state.messages.append({
-        "role": "assistant",
-        "content": answer,
-        "similarity": result["similarity"]
-    })
-
     with st.chat_message("assistant"):
+
+        with st.spinner(
+            "Searching college information and generating answer..."
+        ):
+
+            try:
+                result = chatbot.get_response(
+                    user_question,
+                    selected_college
+                )
+
+                answer = result["answer"]
+                similarity = result["similarity"]
+
+            except Exception:
+                answer = (
+                    "Sorry, I could not generate a response right now. "
+                    "Please check the Groq API configuration and internet "
+                    "connection, then try again."
+                )
+
+                similarity = 0
 
         st.write(answer)
 
         st.caption(
-            f"Matching similarity: {result['similarity']}%"
+            f"Relevance score: {similarity}%"
         )
+
+    st.session_state.messages.append({
+        "role": "assistant",
+        "content": answer,
+        "similarity": similarity
+    })
 
 
 # --------------------------------

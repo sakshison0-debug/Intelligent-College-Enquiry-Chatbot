@@ -12,9 +12,57 @@
                         "courses",
                         "programs",
                         "branches",
-                        "degrees"
+                        "degrees",
+                        "engineering",
+                        "btech"
                     ],
-                    "answer": "Indore Institute of Science and Technology offers engineering and technology-related programs. Please check the official college website for the current list of courses."
+                    "answer": "IIST offers undergraduate engineering programmes including Computer Science and Engineering (CSE), Information Technology (IT), Electronics and Communication Engineering (ECE), Civil Engineering, Mechanical Engineering, Artificial Intelligence and Machine Learning (AI & ML), Robotics and Artificial Intelligence (RAI), Computer Science and Engineering - Data Science (CSE-DS), and Electronics and Computer Science (ECS). The institute also lists postgraduate programmes including M.E. in Computer Science and Engineering, Machine Design and Digital Communication. Course availability may vary by academic year."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does IIST offer Artificial Intelligence and Machine Learning?",
+                    "keywords": [
+                        "ai",
+                        "ml",
+                        "aiml",
+                        "artificial intelligence",
+                        "machine learning",
+                        "branch"
+                    ],
+                    "answer": "Yes. Artificial Intelligence and Machine Learning (AI & ML) is listed among the undergraduate programmes offered by IIST."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does IIST offer Computer Science Engineering?",
+                    "keywords": [
+                        "computer science",
+                        "cse",
+                        "computer engineering",
+                        "cs"
+                    ],
+                    "answer": "Yes. Computer Science and Engineering (CSE) is one of the undergraduate engineering programmes listed by IIST."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does IIST offer Information Technology?",
+                    "keywords": [
+                        "information technology",
+                        "it",
+                        "technology branch"
+                    ],
+                    "answer": "Yes. Information Technology (IT) is listed among the undergraduate programmes offered by IIST."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does IIST offer postgraduate courses?",
+                    "keywords": [
+                        "postgraduate",
+                        "pg",
+                        "masters",
+                        "m.e",
+                        "higher studies"
+                    ],
+                    "answer": "IIST lists postgraduate programmes including M.E. in Computer Science and Engineering, Machine Design and Digital Communication. Please verify current admission availability with the institute."
                 },
                 {
                     "category": "admission",
@@ -23,9 +71,22 @@
                         "admission",
                         "apply",
                         "application",
-                        "enrollment"
+                        "enrollment",
+                        "registration"
                     ],
-                    "answer": "For admission details, eligibility and application procedures, please refer to the official IIST admission information or contact the college admission office."
+                    "answer": "For admission to IIST, students should check the latest admission notifications, eligibility requirements and counselling or application procedure on the official college website. You can also contact the admission office."
+                },
+                {
+                    "category": "admission",
+                    "question": "What is the eligibility for B.Tech admission?",
+                    "keywords": [
+                        "eligibility",
+                        "btech",
+                        "12th",
+                        "qualification",
+                        "jee"
+                    ],
+                    "answer": "B.Tech admission eligibility depends on the current admission rules, qualifying examination and applicable counselling process. Please check the latest IIST admission notification for exact eligibility."
                 },
                 {
                     "category": "fees",
@@ -34,9 +95,10 @@
                         "fees",
                         "fee",
                         "cost",
-                        "payment"
+                        "payment",
+                        "tuition"
                     ],
-                    "answer": "The fee structure may vary by course and academic year. Please contact the college office or check the official website for updated fees."
+                    "answer": "IIST fees may vary according to the programme and academic year. For the latest tuition fees and other charges, check the official fee notification or contact the college office."
                 },
                 {
                     "category": "placement",
@@ -45,9 +107,10 @@
                         "placement",
                         "jobs",
                         "companies",
-                        "recruitment"
+                        "recruitment",
+                        "career"
                     ],
-                    "answer": "For the latest placement statistics, recruiting companies and placement opportunities, please contact the IIST placement cell."
+                    "answer": "IIST has a dedicated Career Development Centre that supports students through career development and employability activities. For current placement statistics, company names and placement records, contact the placement cell."
                 },
                 {
                     "category": "location",
@@ -56,9 +119,10 @@
                         "location",
                         "address",
                         "where",
-                        "place"
+                        "place",
+                        "indore"
                     ],
-                    "answer": "Indore Institute of Science and Technology is located in Indore, Madhya Pradesh. Please verify the current campus address on its official website."
+                    "answer": "Indore Institute of Science and Technology is located in Indore, Madhya Pradesh. Please check the official website for the latest campus address and directions."
                 },
                 {
                     "category": "other",
@@ -66,9 +130,10 @@
                     "keywords": [
                         "library",
                         "timing",
-                        "books"
+                        "books",
+                        "reading"
                     ],
-                    "answer": "The college library is available for students from 9 AM to 6 PM. Please confirm the current timing with the college."
+                    "answer": "The library timing provided in this chatbot dataset is 9 AM to 6 PM. Please confirm the current timing with the college library."
                 },
                 {
                     "category": "other",
@@ -80,7 +145,40 @@
                         "playground",
                         "activities"
                     ],
-                    "answer": "Please contact the college office for information about sports facilities."
+                    "answer": "For details about available sports facilities, playgrounds and sports activities at IIST, please contact the college office."
+                },
+                {
+                    "category": "other",
+                    "question": "Does IIST provide hostel facilities?",
+                    "keywords": [
+                        "hostel",
+                        "accommodation",
+                        "rooms",
+                        "stay",
+                        "residence"
+                    ],
+                    "answer": "Please contact the IIST administration or check the official website for current hostel availability, accommodation charges and facilities."
+                },
+                {
+                    "category": "other",
+                    "question": "Does IIST provide internship opportunities?",
+                    "keywords": [
+                        "internship",
+                        "training",
+                        "industry",
+                        "practical",
+                        "experience"
+                    ],
+                    "answer": "IIST provides career development and industry-oriented learning activities. For details about current internship opportunities and industry tie-ups, contact the relevant department or Career Development Centre."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does IIST offer Data Science?",
+                    "keywords": [
+                        "data science",
+                        "CSE-DS"
+                    ],
+                    "answer": "Yes, IIST offers Computer Science and Engineering - Data Science (CSE-DS)"
                 }
             ]
         },
@@ -96,9 +194,68 @@
                         "courses",
                         "programs",
                         "branches",
-                        "degrees"
+                        "degrees",
+                        "engineering",
+                        "btech"
                     ],
-                    "answer": "SGSITS offers engineering, technology and other academic programs. Check the official SGSITS website for the current course list."
+                    "answer": "According to the SGSITS undergraduate admissions information for 2026-27, undergraduate programmes include B.Tech in Civil Engineering, Computer Science and Engineering, Electronics and Telecommunication Engineering, Electrical Engineering, Mechanical Engineering, Information Technology, Electronics and Instrumentation Engineering, Biomedical Engineering, Industrial and Production Engineering, Civil Engineering (Hindi), and AI and Robotics. The institute also lists B.Pharm and B.Des programmes. Programme availability and seats are subject to approval."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does SGSITS offer Computer Science Engineering?",
+                    "keywords": [
+                        "computer science",
+                        "cse",
+                        "computer engineering",
+                        "cs"
+                    ],
+                    "answer": "Yes. Computer Science and Engineering is one of the undergraduate programmes offered by SGSITS."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does SGSITS offer Information Technology?",
+                    "keywords": [
+                        "information technology",
+                        "it",
+                        "technology branch"
+                    ],
+                    "answer": "Yes. Information Technology (IT) is listed among the undergraduate programmes offered by SGSITS."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does SGSITS offer AI and Robotics?",
+                    "keywords": [
+                        "ai",
+                        "robotics",
+                        "artificial intelligence",
+                        "ai robotics"
+                    ],
+                    "answer": "Yes. AI and Robotics is listed among the undergraduate programmes in the SGSITS 2026-27 admission information."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does SGSITS offer Pharmacy?",
+                    "keywords": [
+                        "pharmacy",
+                        "bpharm",
+                        "b pharma",
+                        "pharmaceutical"
+                    ],
+                    "answer": "Yes. Bachelor of Pharmacy (B.Pharm) is listed among the undergraduate programmes offered by SGSITS."
+                },
+                {
+                    "category": "courses",
+                    "question": "Does SGSITS offer postgraduate courses?",
+                    "keywords": [
+                        "postgraduate",
+                        "pg",
+                        "masters",
+                        "mtech",
+                        "me",
+                        "mba",
+                        "mca"
+                    ],
+                    "answer": "SGSITS offers postgraduate programmes including M.E. programmes, MBA and MCA. It also offers Ph.D. research programmes. Check the official academics and admissions pages for the current programme list."
                 },
                 {
                     "category": "admission",
@@ -107,9 +264,23 @@
                         "admission",
                         "apply",
                         "eligibility",
-                        "entrance"
+                        "entrance",
+                        "jee",
+                        "counselling"
                     ],
-                    "answer": "For current admission procedures and eligibility criteria, refer to the official SGSITS admission information."
+                    "answer": "For B.Tech admission in the 2026-27 session, SGSITS lists admission through JEE Main and MPDTE centralized counselling. Students should register on the MPDTE counselling portal, upload the required documents and fill their institute and branch preferences."
+                },
+                {
+                    "category": "admission",
+                    "question": "What is the eligibility for B.Tech admission at SGSITS?",
+                    "keywords": [
+                        "eligibility",
+                        "btech",
+                        "12th",
+                        "qualification",
+                        "jee main"
+                    ],
+                    "answer": "B.Tech admission at SGSITS is based on the applicable admission and counselling rules, including JEE Main scores for the 2026-27 admission process. Check the latest official admission notification for detailed academic eligibility and requirements."
                 },
                 {
                     "category": "fees",
@@ -118,9 +289,10 @@
                         "fees",
                         "fee",
                         "cost",
-                        "payment"
+                        "payment",
+                        "tuition"
                     ],
-                    "answer": "SGSITS fees depend on the course and academic year. Please check the official fee notification."
+                    "answer": "SGSITS fees depend on the programme and academic year. Refer to the official fee notification or contact the admission office for the latest fee structure."
                 },
                 {
                     "category": "placement",
@@ -129,9 +301,10 @@
                         "placement",
                         "jobs",
                         "companies",
-                        "recruitment"
+                        "recruitment",
+                        "career"
                     ],
-                    "answer": "For verified placement statistics and company details, contact the SGSITS placement cell or check its official placement information."
+                    "answer": "SGSITS provides placement and training support for students. For verified placement statistics, recruiting company names, packages and current opportunities, check the official placement information or contact the placement cell."
                 },
                 {
                     "category": "location",
@@ -140,9 +313,58 @@
                         "location",
                         "address",
                         "where",
-                        "place"
+                        "place",
+                        "indore"
                     ],
-                    "answer": "SGSITS is located in Indore, Madhya Pradesh."
+                    "answer": "SGSITS is located at 23, Sir M. Visvesvaraya Marg, Indore, Madhya Pradesh 452003."
+                },
+                {
+                    "category": "other",
+                    "question": "Does SGSITS provide hostel facilities?",
+                    "keywords": [
+                        "hostel",
+                        "accommodation",
+                        "rooms",
+                        "stay",
+                        "residence"
+                    ],
+                    "answer": "For current hostel availability, accommodation charges, eligibility and facilities, please contact the SGSITS administration or check the official website."
+                },
+                {
+                    "category": "other",
+                    "question": "Does SGSITS provide sports facilities?",
+                    "keywords": [
+                        "sports",
+                        "games",
+                        "facilities",
+                        "playground",
+                        "activities"
+                    ],
+                    "answer": "SGSITS lists sports facilities including pickleball, billiards, snooker, tennis, badminton and cricket. Please contact the institute for current facility timings and availability."
+                },
+                {
+                    "category": "other",
+                    "question": "Does SGSITS offer Ph.D. programmes?",
+                    "keywords": [
+                        "phd",
+                        "doctorate",
+                        "research",
+                        "doctoral",
+                        "research programme"
+                    ],
+                    "answer": "Yes. SGSITS offers Ph.D. research programmes across multiple departments. For current research areas, eligibility and admission details, check the official Ph.D. admissions information."
+                },
+                {
+                    "category": "other",
+                    "question": "Does SGSITS offer internship opportunities?",
+                    "keywords": [
+                        "internship",
+                        "training",
+                        "industry",
+                        "practical",
+                        "experience"
+                    ],
+                    "answer": "SGSITS promotes experiential learning through internships, research initiatives, innovation activities and industry collaborations. Contact the relevant department or placement cell for current opportunities."
                 }
             ]
         }
